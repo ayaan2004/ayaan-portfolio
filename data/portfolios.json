@@ -1,0 +1,162 @@
+{
+  "home1": [
+    {
+      "id": 1,
+      "href": "/img/works/1400x1050_w01.webp",
+      "src": "/img/works/1400x1050_w01.webp",
+      "width": 1400,
+      "height": 1050,
+      "size": "1400x1050",
+      "title": "Designer Portfolio",
+      "category": "UI/UX design",
+      "description": "Mauris porttitor lobortis ligula, quis molestie lorem scelerisque eu. Morbi aliquam enim odio, a mollis ipsum tristique eu."
+    },
+    {
+      "id": 2,
+      "href": "/img/works/1100x1400_w02.webp",
+      "src": "/img/works/1100x1400_w02.webp",
+      "width": 1100,
+      "height": 1400,
+      "size": "1100x1400",
+      "title": "Idea Character",
+      "category": "AI Illustration",
+      "description": "Mauris porttitor lobortis ligula, quis molestie lorem scelerisque eu. Morbi aliquam enim odio, a mollis ipsum tristique eu.",
+      "opposite": true
+    },
+    {
+      "id": 3,
+      "href": "/img/works/1400x1400_w03.webp",
+      "src": "/img/works/1400x1400_w03.webp",
+      "width": 1400,
+      "height": 1400,
+      "size": "1400x1400",
+      "title": "Robot Character",
+      "category": "3D Render",
+      "description": "Mauris porttitor lobortis ligula, quis molestie lorem scelerisque eu. Morbi aliquam enim odio, a mollis ipsum tristique eu.",
+      "opposite": true
+    },
+    {
+      "id": 4,
+      "href": "/img/works/1400x1050_w04.webp",
+      "src": "/img/works/1400x1050_w04.webp",
+      "width": 1400,
+      "height": 1050,
+      "size": "1400x1050",
+      "title": "Infinity",
+      "category": "3D Illustration",
+      "description": "Mauris porttitor lobortis ligula, quis molestie lorem scelerisque eu. Morbi aliquam enim odio, a mollis ipsum tristique eu."
+    },
+    {
+      "id": 5,
+      "href": "/img/works/1400x1050_w05.webp",
+      "src": "/img/works/1400x1050_w05.webp",
+      "width": 1400,
+      "height": 1050,
+      "size": "1400x1050",
+      "title": "Designer Portfolio",
+      "category": "UI/UX design",
+      "description": "Mauris porttitor lobortis ligula, quis molestie lorem scelerisque eu. Morbi aliquam enim odio, a mollis ipsum tristique eu."
+    }
+  ],
+  "home2": [
+    {
+      "id": 1,
+      "title": "Developer Portfolio",
+      "style": "dark",
+      "portrait": "/img/works/work-single/dev_portfolio_portrait.png",
+      "landscape": "/img/works/work-single/dev_portfolio_landscape.png",
+      "type": "Web App",
+      "role": "Frontend Developer",
+      "date": "2025",
+      "client": "Personal Project",
+      "description": "A premium, dynamic and interactive developer portfolio website showcasing my web design, frontend components, and styling capabilities.",
+      "challenge": "Designing a highly interactive UX with smooth transitions, custom animations, and responsive layouts across all device screens.",
+      "solution": "Used Next.js, React, and CSS animations, leveraging Tailwind CSS and custom layout schemes to provide an elegant developer presentation.",
+      "projectLink": "#"
+    },
+    {
+      "id": 2,
+      "title": "AI Chatbot",
+      "style": "light",
+      "portrait": "/img/works/work-single/ai_chatbot_portrait.png",
+      "landscape": "/img/works/work-single/ai_chatbot_landscape.png",
+      "type": "AI Application",
+      "role": "Full Stack Developer",
+      "date": "2025",
+      "client": "Personal Project",
+      "description": "An intelligent chatbot application integrating natural language processing APIs, offering dynamic user-friendly chat interface.",
+      "challenge": "Integrating real-time API responses, managing message state history, and delivering responsive AI feedback without blocking the UI.",
+      "solution": "Built a Node.js/Python backend with a React client, using stream interfaces and WebSockets to enable fast, real-time message streaming.",
+      "projectLink": "#"
+    },
+    {
+      "id": 3,
+      "title": "Task Manager",
+      "style": "light",
+      "portrait": "/img/works/work-single/task_manager_portrait.png",
+      "landscape": "/img/works/work-single/task_manager_landscape.png",
+      "type": "Productivity App",
+      "role": "Full Stack Developer",
+      "date": "2024",
+      "client": "Personal Project",
+      "description": "A comprehensive full-stack task management system enabling users to organize, assign, and track their workflows and tasks.",
+      "challenge": "Designing a secure user authentication model, database schema design, and seamless dragging/reordering of items in task lists.",
+      "solution": "Developed the application using the MERN stack (MongoDB, Express, React, Node.js) with JSON Web Tokens (JWT) for authentication and Drag-and-Drop library for task interactions.",
+      "projectLink": "#"
+    },
+    {
+      "id": 4,
+      "title": "Weather Dashboard",
+      "style": "light",
+      "portrait": "/img/works/work-single/weather_dashboard_portrait.png",
+      "landscape": "/img/works/work-single/weather_dashboard_landscape.png",
+      "type": "Frontend App",
+      "role": "Frontend Developer",
+      "date": "2024",
+      "client": "Open Source",
+      "description": "A responsive weather web interface displaying real-time weather information and forecast data based on user search query.",
+      "challenge": "Working with live weather web APIs, handling network errors, and dynamically rendering weather icons corresponding to different conditions.",
+      "solution": "Built with modern JavaScript and tailwind CSS, using Fetch API for data integration and styling components dynamically based on weather code mappings.",
+      "projectLink": "#"
+    }
+  ],
+  "home3": [
+    {
+      "id": 1,
+      "popupId": "#portfolio-popup-1",
+      "title": "Blayden portfolio template",
+      "style": "dark",
+      "portrait": "/img/works/work-single/600x800_w03-top.webp",
+      "landscape": "/img/works/1920x1080_w01.webp",
+
+      "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores, nesciunt."
+    },
+    {
+      "id": 2,
+      "popupId": "#portfolio-popup-2",
+      "title": "Anime style fantasy scenes",
+      "style": "light",
+      "portrait": "/img/works/work-single/600x800_w04-top.webp",
+      "landscape": "/img/works/work-single/1920x800_w04-01.webp",
+      "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores, nesciunt."
+    },
+    {
+      "id": 3,
+      "popupId": "#portfolio-popup-3",
+      "title": "PX101 flexible speaker",
+      "style": "dark",
+      "portrait": "/img/works/work-single/600x800_w01-top.webp",
+      "landscape": "/img/works/work-single/1920x800_w01-01.webp",
+      "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores, nesciunt."
+    },
+    {
+      "id": 4,
+      "popupId": "#portfolio-popup-4",
+      "title": "Reflection AI project",
+      "style": "light",
+      "portrait": "/img/works/work-single/600x800_w02-top.webp",
+      "landscape": "/img/works/work-single/1920x800_w02-01.webp",
+      "text": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Maiores, nesciunt."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "home1": [
+    {
+      "id": 1,
+      "title": "AI-Powered Art &\nGraphic Design",
+      "icon": "ph-thin ph-bezier-curve",
+      "text": "I leverage Midjourney, Stable Diffusion, and Blender to produce high-impact, custom visual assets and realistic 3D renders.",
+      "imgS": "/img/services/ai_design.png",
+      "imgM": "/img/services/ai_design.png"
+    },
+    {
+      "id": 2,
+      "title": "AI-Integrated\nFrontend Development",
+      "icon": "ph-thin ph-code",
+      "text": "I craft clean, high-performance user interfaces using Next.js, Framer, and Tailwind, powered by modern AI assistant workflows.",
+      "imgS": "/img/services/ai_frontend.png",
+      "imgM": "/img/services/ai_frontend.png"
+    },
+    {
+      "id": 3,
+      "title": "AI-Driven Brand\nIdentity Solutions",
+      "icon": "ph-thin ph-cube",
+      "text": "I utilize predictive models and smart branding tools to design custom logos, unique brand voices, and cohesive design systems.",
+      "imgS": "/img/services/ai_brand.png",
+      "imgM": "/img/services/ai_brand.png"
+    },
+    {
+      "id": 4,
+      "title": "AI Marketing &\nSEO Optimization",
+      "icon": "ph-thin ph-graph",
+      "text": "I implement AI-driven marketing strategies, automated email campaigns, and advanced analytics to maximize visibility and SEO rank.",
+      "imgS": "/img/services/ai_marketing.png",
+      "imgM": "/img/services/ai_marketing.png"
+    }
+  ],
+  "home2": [
+    {
+      "id": 1,
+      "title": "AI-Integrated\nFrontend Development",
+      "text": "I craft clean, high-performance user interfaces using Next.js, Framer, and Tailwind, powered by modern AI assistant workflows.",
+      "src": "/img/services/ai_frontend.png"
+    },
+    {
+      "id": 2,
+      "title": "AI-Powered Art &\nGraphic Design",
+      "text": "I leverage Midjourney, Stable Diffusion, and Blender to produce high-impact, custom visual assets and realistic 3D renders.",
+      "src": "/img/services/ai_design.png"
+    },
+    {
+      "id": 3,
+      "title": "AI-Driven Brand\nIdentity Solutions",
+      "text": "I utilize predictive models and smart branding tools to design custom logos, unique brand voices, and cohesive design systems.",
+      "src": "/img/services/ai_brand.png"
+    },
+    {
+      "id": 4,
+      "title": "AI Marketing &\nSEO Optimization",
+      "text": "I implement AI-driven marketing strategies, automated email campaigns, and advanced analytics to maximize visibility and SEO rank.",
+      "src": "/img/services/ai_marketing.png"
+    }
+  ],
+  "home3": [
+    {
+      "id": 1,
+      "title": "AI-Integrated\nFrontend Development",
+      "text": "I craft clean, high-performance user interfaces using Next.js, Framer, and Tailwind, powered by modern AI assistant workflows.",
+      "src": "/img/services/ai_frontend.png"
+    },
+    {
+      "id": 2,
+      "title": "AI-Powered Art &\nGraphic Design",
+      "text": "I leverage Midjourney, Stable Diffusion, and Blender to produce high-impact, custom visual assets and realistic 3D renders.",
+      "src": "/img/services/ai_design.png"
+    },
+    {
+      "id": 3,
+      "title": "AI-Driven Brand\nIdentity Solutions",
+      "text": "I utilize predictive models and smart branding tools to design custom logos, unique brand voices, and cohesive design systems.",
+      "src": "/img/services/ai_brand.png"
+    },
+    {
+      "id": 4,
+      "title": "AI Marketing &\nSEO Optimization",
+      "text": "I implement AI-driven marketing strategies, automated email campaigns, and advanced analytics to maximize visibility and SEO rank.",
+      "src": "/img/services/ai_marketing.png"
+    }
+  ]
+}
+
